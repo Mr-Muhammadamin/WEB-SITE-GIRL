@@ -1,0 +1,39 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link " Girl Blog" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e5]: 
+        - text: Girl Blog
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Home" [ref=e9] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e10]:
+          - link "Admin" [ref=e11] [cursor=pointer]:
+            - /url: /admin/
+  - main [ref=e12]:
+    - generic [ref=e14]:
+      - heading "Welcome to Girl Blog" [level=1] [ref=e15]
+      - paragraph [ref=e16]: Discover inspiring stories, fashion tips, and lifestyle ideas
+    - generic [ref=e19]:
+      - generic [ref=e20]: 
+      - heading "No posts yet" [level=3] [ref=e21]
+      - paragraph [ref=e22]: Check back soon for new content!
+      - link "Create First Post" [ref=e23] [cursor=pointer]:
+        - /url: /admin/
+  - contentinfo [ref=e24]:
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - link "" [ref=e27] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e28]: 
+        - link "" [ref=e29] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e30]: 
+        - link "" [ref=e31] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e32]: 
+      - paragraph [ref=e33]:
+        - text: © 2024 Girl Blog. Made with
+        - generic [ref=e34]: 

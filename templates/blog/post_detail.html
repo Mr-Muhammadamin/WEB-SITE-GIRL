@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ post.title }} - Girl Blog{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <article class="post-detail">
+                <header class="post-header text-center mb-5">
+                    <h1 class="post-title display-4">{{ post.title }}</h1>
+                    <div class="post-meta text-muted mt-3">
+                        <span><i class="fas fa-user me-2"></i>{{ post.author.username }}</span>
+                        <span class="mx-3">|</span>
+                        <span><i class="fas fa-calendar me-2"></i>{{ post.created_at|date:"F d, Y" }}</span>
+                        {% if post.updated_at != post.created_at %}
+                        <span class="mx-3">|</span>
+                        <span><i class="fas fa-edit me-2"></i>Updated {{ post.updated_at|date:"F d, Y" }}</span>
+                        {% endif %}
+                    </div>
+                </header>
+
+                {% if post.image %}
+                <div class="post-image mb-5">
+                    <img src="{{ post.image.url }}" alt="{{ post.title }}" class="img-fluid rounded shadow">
+                </div>
+                {% endif %}
+
+                <div class="post-content">
+                    {{ post.content|linebreaks }}
+                </div>
+
+                <div class="post-footer mt-5 pt-4 border-top">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <a href="{% url 'post_list' %}" class="btn btn-outline-pink">
+                            <i class="fas fa-arrow-left me-2"></i>Back to Home
+                        </a>
+                        <div class="share-buttons">
+                            <span class="text-muted me-2">Share:</span>
+                            <a href="#" class="btn btn-sm btn-outline-secondary mx-1"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary mx-1"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary mx-1"><i class="fab fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</div>
+{% endblock %}
